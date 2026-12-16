@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            line-height: 1.5;
+            height: 100vh;
+            background-color: rgb(249, 242, 234);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .box{
+            background-color: white;
+            height: 85%;
+            width: 25%;
+            border: 1px solid black;
+            border-radius: 10px;
+        }
+        .photo{
+            background-image: url(pasta.png.png);
+            background-size: cover;
+            width: 100%;
+            height: 30%;
+            border: 1px solid black;
+            border-radius: 10px;
+        }
+        img{
+            /* height: 100%; */
+            /* width: 100%; */
+        }
+        .min{
+            line-height: 0.8;
+            height: 20px;
+            width: 70px;
+            background-color: orange;
+            color: white;
+            border-radius: 30px;
+            padding: 5px 10px;
+            position: relative;
+            left: 240px;
+            top: 10px;
+            z-index: 1000;
+         }
+         .Khanabanao input:checked+span{
+            text-decoration: line-through;
+            color: grey;
+         }
+         .Khanabanao{
+            list-style-type: none;
+         }
+         .content{
+            padding: 20px 0 0 20px;
+            background-color: white;
+         }
+         li{
+            margin:0 20px;
+         }
+         span{
+            padding-left: 20px;
+         }
+         .content h4{
+            color: orange;
+         }
+         .Khanabanao li{
+            border-bottom: 1px dashed lightgrey;
+         }
+         img{
+            position: relative;
+            height: 100%;
+            width: 100%;
+         }
+    </style>
+
+</head>
+<body>
+    <div class="box">
+        <div class="photo">
+            <div class="min"> 25 min</div>
+            <!-- <img src="pasta.png.png" alt=""> -->
+        </div>
+        <div class="content">
+            <h3>Vegetable Pasta</h3>
+            <p>Serves 2 · Easy</p>
+            <h4>INGREDIENTS</h4>
+            <ul class="Khanabanao">
+                <li><label><input type="checkbox"><span>200g Pasta</span></input></label></li>
+                <li><label><input type="checkbox"><span>1 cup chopped vegetables</span></input></label></li>
+                <li><label><input type="checkbox"><span> 2 tbsp olive oil</span></input></label></li>
+                <li><label><input type="checkbox"><span>Salt and Pepper</span></input></label></li>
+            </ul>
+            <h4>Steps</h4>
+            <ol class="steps">
+                <li>Boil pasta in salted water until tender. </li>
+                <li>Saute vegetables in olive oil for 5 minutes. </li>
+                <li>Toss everything together and season to taste. </li>
+            </ol>
+        </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tech Fest</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: system-ui ;
+    color: #ffffff;
+  }
+
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #8a70b4, #6c5298 55%, #513c7c);
+  }
+
+  /* Decorative circles */
+  .circle {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  .circle-one {
+    width: 320px;
+    height: 320px;
+    top: -90px;
+    left: -100px;
+  }
+
+  .circle-two {
+    width: 260px;
+    height: 260px;
+    bottom: -80px;
+    right: -70px;
+  }
+
+  .tag {
+    font-size: 18px;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-size: clamp(42px, 9vw, 90px);
+    font-weight: 900;
+    text-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    margin-bottom: 12px;
+  }
+
+  .subtitle {
+    font-size: 22px;
+    margin-bottom: 30px;
+  }
+
+  .countdown {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 30px;
+  }
+
+  .box {
+    width: 115px;
+    padding: 20px 10px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s;
+  }
+
+  .box:hover {
+    transform: translateY(-6px);
+  }
+
+  .box h2 {
+    font-size: 32px;
+    margin-bottom: 6px;
+  }
+
+  .box p {
+    font-size: 12px;
+    text-transform: uppercase;
+  }
+
+  .details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .details span {
+    background: #f1efff;
+    color: #3f51a8;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 30px;
+  }
+</style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="circle circle-one"></div>
+    <div class="circle circle-two"></div>
+
+    <p class="tag">Annual Event</p>
+    <h1>Tech Fest 2026</h1>
+    <p class="subtitle">Coding, Design &amp; Creativity</p>
+
+    <div class="countdown">
+      <div class="box">
+        <h2>12</h2>
+        <p>Days</p>
+      </div>
+      <div class="box">
+        <h2>08</h2>
+        <p>Hours</p>
+      </div>
+      <div class="box">
+        <h2>45</h2>
+        <p>Minutes</p>
+      </div>
+    </div>
+
+    <div class="details">
+      <span>15 DEC 2026</span>
+      <span>10:00 AM</span>
+      <span>Main Auditorium</span>
+    </div>
+  </section>
+
+</body>
+</html>
